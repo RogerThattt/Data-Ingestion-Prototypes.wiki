@@ -4,4 +4,6 @@ We need to read large CSV files from cloud storage, cleanse the data, and store 
 
 Solution Approach:
 
-File Ingestion: Use the spark.read.csv function to read the CSV files from cloud storage (e.g., AWS S3 or Azure Blob Storage).
+* File Ingestion: Use the spark.read.csv function to read the CSV files from cloud storage (e.g., AWS S3 or Azure Blob Storage).
+
+* Data Cleansing: I would remove corrupted records using filter() or dropna() to eliminate rows with missing critical information or invalid values.
