@@ -1,0 +1,7 @@
+Welcome to the Data-Ingestion-Prototypes wiki!
+
+We need to read large CSV files from cloud storage, cleanse the data, and store it in Delta Lake for optimized querying.
+
+Solution Approach:
+
+File Ingestion: Use the spark.read.csv function to read the CSV files from cloud storage (e.g., AWS S3 or Azure Blob Storage).
