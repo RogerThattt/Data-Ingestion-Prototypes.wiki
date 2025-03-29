@@ -9,3 +9,5 @@ Solution Approach:
 * Data Cleansing: I would remove corrupted records using filter() or dropna() to eliminate rows with missing critical information or invalid values.
 
 * Storing in Delta Lake: After cleansing, write the data to Delta Lake, partitioning by transaction date for performance.
+
+* Optimization: Use Delta Lake’s Z-Ordering for optimization to speed up future queries.
